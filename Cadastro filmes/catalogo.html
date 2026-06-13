@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineMatch Pro - Catálogo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <h1>CineMatch Pro</h1>
+
+    <nav class="menu">
+      <a href="index.html">Cadastro</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="https://www.imdb.com/chart/top/" target="_blank">Sugestões</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="estatisticas">
+      <h2>Estatísticas</h2>
+      <p>Total de obras cadastradas: <strong id="totalFilmes">0</strong></p>
+      <p>Total de minutos assistidos: <strong id="totalMinutos">0</strong></p>
+    </section>
+
+    <section class="area-catalogo">
+      <h2>Meu catálogo</h2>
+
+      <div id="catalogo" class="catalogo"></div>
+
+      <p id="catalogoVazio" class="mensagem"></p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>CineMatch Pro - Projeto SENAI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
